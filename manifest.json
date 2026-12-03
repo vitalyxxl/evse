@@ -1,6 +1,6 @@
 {
   "name": "EVSE Controller",
-  "version": "20261203",
+  "version": "20261204",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
