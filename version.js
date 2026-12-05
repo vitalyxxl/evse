@@ -1,3 +1,3 @@
 {
-  "firmware": { "date": 20261204 }
+  "firmware": { "date": 20261205 }
 }
