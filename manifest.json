@@ -1,9 +1,11 @@
 {
   "name": "EVSE Controller",
   "version": "20261205",
+  "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
+      "improv": false,
       "parts": [
         {
           "path": "bootloader.bin",
