@@ -1,6 +1,6 @@
 {
   "name": "EVSE Controller",
-  "version": "20261205",
+  "version": "20261208",
   "new_install_prompt_erase": true,
   "builds": [
     {
